@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIMATULAB3</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        
+        #container {
+            width: 75%;
+            margin: 20px auto;
+            background-color: white;
+            border: 2px solid black;
+            border-radius: 8px;
+        }
+
+        
+        #banner {
+            background-color: green;
+            color: black;
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 2px solid #222;
+        }
+
+        #banner h1 {
+            margin: 0;
+            color: white;
+        }
+
+        #banner p {
+            color: whitesmoke;
+            font-style: italic;
+        }
+
+        
+        #main {
+            display: table;
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        
+        #menu {
+            display: table-cell;
+            width: 25%;
+            background-color: skyblue;
+            border-right: 2px solid black;
+            text-align: center;
+            vertical-align: top;
+            padding-top: 20px;
+            box-sizing: border-box;
+        }
+
+        #menu a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            margin: 25px 20px;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+
+        #menu a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+
+       
+        #content {
+            display: table-cell;
+            width: 75%;
+            padding: 20px;
+            box-sizing: border-box;
+            background-color: rgb(126, 198, 19);
+        }
+
+        #content h2 {
+            color: black;
+            text-align: center;
+        }
+
+        p.intro {
+            text-align: center;
+            color: black;
+            font-size: 16px;
+            margin: 20px 0;
+        }
+
+        .category {
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .category img {
+            width: 300px;
+            border-radius: 10px;
+            border: 2px solid black;
+        }
+
+        .category h3 {
+            color: black;
+            margin-top: 10px;
+        }
+
+        .category p {
+            width: 70%;
+            margin: 10px auto;
+            color: black;
+            line-height: 1.8;
+        }
+
+        
+        #footer {
+            background-color: gray;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            border-top: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="container">
+
+        <div id="banner">
+            <img src="banner,,.png">
+        </div>
+
+        <div id="main">
+
+            <div id="menu">
+                <a href="index.html">Home</a>
+                
+                <a href="categories.html">Categories</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div id="content">
+                <h2><a href="https://explore.org/">Explore Nature</a></h2>
+
+                <p class="intro">
+                    In Connect With Nature, our categories help you explore the peace and beauty of different natural places. 
+                    Each one has its own story, its own calmness, and its own way of helping you relax.
+                </p>
+
+                <div class="category">
+                    <img src="forest.jpg" alt="Forest">
+                    <h3>Forests</h3>
+                    <p>
+                        Step into the green heart of the earth. Forests remind us of peace, life, and balance  a quiet place where the air feels fresh and time slows down.
+                    </p>
+                </div>
+
+                <div class="category">
+                    <img src="beach.jpg" alt="Beach">
+                    <h3>Beaches</h3>
+                    <p>
+                        Listen to the waves and feel the sand under your feet. Beaches are a symbol of freedom and calm, where the sound of the ocean clears your mind.
+                    </p>
+                </div>
+
+                <div class="category">
+                    <img src="mountain.jpg" alt="Mountains">
+                    <h3>Mountains</h3>
+                    <p>
+                        Majestic and powerful, mountains remind us to stay strong and reach for greater heights. They stand tall as a symbol of patience and peace.
+                    </p>
+                </div>
+
+                
+            </div>
+        </div>
+
+        <div id="footer">
+            <p>&copy; 2025 Connect With Nature | All Rights Reserved</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

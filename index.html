@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIMATULAB3</title>
+
+    <style type="text/css">
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            overflow-x: hidden; 
+        }
+
+       
+        #container {
+            width: 75%;
+            margin: 20px auto;
+            background-color: white;
+            border: 2px solid black;
+            border-radius: 8px;
+        }
+
+        
+        #banner {
+            background-color: green;
+            color: black;
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 2px solid black;
+        }
+
+        #banner h1 {
+            margin: 0;
+        }
+
+        #banner p {
+            color: whitesmoke;
+            font-style: italic;
+        }
+
+        
+        #main {
+            display: table;
+            width: 100%;
+            table-layout: fixed;
+        }
+
+        
+        #menu {
+           display: table-cell;
+            width: 25%;
+            background-color: skyblue;
+            border-right: 2px solid black;
+            text-align: center;
+            vertical-align: top;
+            padding-top: 20px;
+            box-sizing: border-box;
+
+
+        }
+
+        #menu a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            margin: 25px 20px;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+
+        #menu a:hover {
+            background-color: whitesmoke;
+            color: black;
+        }
+
+       
+        #content {
+            display: table-cell;
+            width: 75%;
+            padding: 20px;
+            box-sizing: border-box;
+            vertical-align: top;
+            background-color: rgb(126, 198, 19);
+        }
+
+        #content h2 {
+            color: black;
+            text-align: center;
+            font-style: italic;
+            font-size: 30pt;
+        }
+
+       
+        .image-row {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .image-box {
+            display: inline-block;
+            text-align: center;
+            margin: 10px;
+        }
+
+        .image-box img {
+            width: 300px;
+            border: 2px solid black;
+            border-radius: 8px;
+        }
+
+        .caption {
+            font-style: italic;
+            color: black;
+            margin-top: 8px;
+        }
+
+        #content p {
+            text-align: justify;
+            line-height: 2;
+        }
+
+       
+        #footer {
+            background-color: gray;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            border-top: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="container">
+
+        <div id="banner">
+            <img src="banner,,.png">
+        </div>
+
+        <div id="main">
+            <div id="menu">
+                <a href="index.html">Home</a>
+                
+                <a href="categories.html">Categories</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div id="content">
+                <h2>Nature Heals</h2>
+
+                <div class="image-row">
+                    <div class="image-box">
+                        <img src="nature.jpg" alt="Nature Image 1">
+                    </div>
+
+                    <div class="image-box">
+                        <img src="nature2,.jpg" alt="Nature Image 2">
+                        <p class="caption"><a href= "https://www.nature.com/nature/articles">Feel the calm breeze and peace of nature.</a></p>
+
+                    </div>
+                </div>
+
+                <p>
+                    Nature is the physical world and everything in it that is not made by humans. It includes the land, air, water, plants, animals, and all living organisms.
+                     From towering mountains and deep oceans to peaceful forests and wide open skies, nature is full of beauty, mystery, and life.
+                     It provides the essential resources we need to survive, such as clean air to breathe, fresh water to drink, food to eat, and materials for shelter.
+                    Beyond just survival, nature also brings peace and inspiration. The sound of birds singing, the rustling of leaves in the wind, or the calm of a quiet lake can help people feel more relaxed and connected to the world.
+                     Nature changes with the seasons, offering new colors and experiences throughout the year. It teaches us about life, growth, balance, and the importance of taking care of our planet.
+                </p>
+            </div>
+        </div>
+
+        <div id="footer">
+            <p> Explore Nature | Cimatu, John Carl R</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
